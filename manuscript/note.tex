@@ -1,0 +1,242 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Counterexamples to the doubly circulant unistochastic monoid conjecture of Rajchel-Mieldzio\'c, Korzekwa, Pucha\l{}a and \.Zyczkowski},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Circulant unitary lifts; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Counterexamples to the doubly circulant\\
+unistochastic monoid conjecture of\\
+Rajchel-Mieldzio\'c, Korzekwa, Pucha\l{}a and \.Zyczkowski}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We refute the monoid conjecture in arXiv:2101.11288v1, Section IV.B,
+p.~13, after (82), by constructing a doubly circulant unistochastic
+matrix whose square leaves the class in every composite order at least ten.
+In order $qm$, we group the cyclic diagonals by their offsets modulo $m$.
+If the matrix has a circulant unitary lift and its occupied residues lie in
+$r+1$ consecutive positions with $2r<m$, each group carries a multiple
+of $1/q$ of the mass of a column.
+The square in our construction puts mass $1/q^2$ in one group.
+\end{abstract}
+
+\section{The conjecture and a counterexample}
+
+Rajchel-Mieldzio\'c, Korzekwa, Pucha\l{}a and \.Zyczkowski
+\cite[Section IV.B, p.~13, after (82)]{source} describe
+\textquotedblleft a conjecture that doubly circulant unistochastic matrices
+form a monoid.\textquotedblright{}
+Even squaring fails in every composite order $d\ge10$.
+The authors show that the hypocycloid region bounding the spectrum is closed under
+multiplication \cite[Theorem~20 and Lemma~21, pp.~11--13]{source}.
+The obstruction to a lift comes from the distribution of the entries.
+
+Let $S$ denote the cyclic shift $Se_j=e_{j+1}$ on the standard basis of
+$\mathbb C^d$, with indices modulo $d$. A circulant matrix is a sum
+$\sum_{j=0}^{d-1}u_jS^j$. Write $|U|^{\circ 2}$ for the matrix with
+entries $|U_{ij}|^2$. Following \cite[Definitions 5 and 6, p.~4]{source},
+let $\mathcal C_d^2$ consist of the matrices $B=|U|^{\circ 2}$ with $U$
+circulant and unitary. We call $U$ a circulant unitary lift of $B$.
+Products and powers of $B$ use ordinary matrix multiplication.
+
+In order ten take $B=(I+S)(I+S^5)/4$. Its first column and that of
+its square are respectively
+\[
+ \tfrac14(1,1,0,0,0,1,1,0,0,0)^{\mathsf T},\qquad
+ \tfrac18(1,2,1,0,0,1,2,1,0,0)^{\mathsf T}.
+\]
+Pairing positions five apart gives masses $1/2,1/2$ for $B$ and
+$1/4,1/2,1/4$ for $B^2$, omitting zeros. The quarters obstruct a lift.
+
+\begin{theorem}\label{main}
+Let $q\ge2$ and $m\ge5$ be integers. For the cyclic shift $S$ of
+order $qm$ and identity $I$ of that order, set
+\[
+ P=\frac1q\sum_{t=0}^{q-1}S^{tm},\qquad
+ U=I-P+SP,\qquad B=|U|^{\circ 2}.
+\]
+Then $U$ is circulant and orthogonal. For every integer $2\le k<m/2$,
+$B^k$ has no circulant unitary lift.
+\end{theorem}
+
+Every even $d\ge10$ admits $q=2$. For odd composite $d\ge10$ take its
+least prime divisor $q$. Then $m=d/q$ is odd and $m\ge q\ge3$,
+with equality $m=3$ possible only for $d=9$.
+Thus $k=2$ suffices. The identity itself always has a circulant lift.
+
+\newpage
+\section{Mass on residue classes}
+
+In order $qm$, with $q,m$ positive integers, write $S$ for the cyclic shift. For a circulant matrix $A=\sum_{i=0}^{qm-1}a_i S^i$ define
+\[
+ p_j(A)=\sum_{t=0}^{q-1}a_{j+tm}\quad(0\le j<m),\qquad
+ F_A(x)=\sum_{j=0}^{m-1}p_j(A)x^j .
+\]
+For $A\in\mathcal C_{qm}^2$ these masses form a probability vector,
+since the first column of a unitary has norm one. Multiplying shifts adds
+offsets, so $F_{AB}\equiv F_A F_B\pmod{x^m-1}$ for circulant $A,B$.
+
+\begin{lemma}\label{masses}
+Let $q,m,r$ be integers with $q,m\ge1$ and $0\le r<m/2$.
+Among entrywise squared moduli of circulant unitaries of order $qm$,
+the possible first-column masses grouped by row index modulo $m$ and supported on
+$\{0,\ldots,r\}$ are exactly the probability vectors supported there
+whose entries belong to $\frac1q\mathbb Z$.
+\end{lemma}
+
+\begin{proof}
+Write $A=|V|^{\circ 2}$ for a circulant unitary $V$. Different
+powers $S^i$ for $0\le i<qm$ occupy disjoint cyclic diagonals.
+A zero mass therefore forces every corresponding coefficient of $V$
+to vanish. Write
+\[
+ V=\sum_{j=0}^r\sum_{t=0}^{q-1}v_{jt}S^{j+tm},\qquad
+ c_j(w)=\sum_{t=0}^{q-1}v_{jt}w^t,\qquad
+ f_w(z)=\sum_{j=0}^r c_j(w)z^j .
+\]
+Fix a $q$th root of unity $w$. Each of the $m$ roots of $z^m=w$
+is an eigenvalue of $S$, with eigenvector $\sum_{i=0}^{qm-1}z^{-i}e_i$.
+The corresponding eigenvalue of $V$ is $f_w(z)$, of modulus one.
+
+The next step is a finite version of the scalar shift rigidity in
+Meyer's no-go lemma \cite[Section 2, pp.~4--5]{meyer}.
+The polynomial
+\[
+ z^r\left(f_w(z)\sum_{j=0}^r\overline{c_j(w)}z^{-j}-1\right)
+\]
+has degree at most $2r$ and vanishes at all $m>2r$ roots. It is
+identically zero. If the extreme nonzero coefficients of $f_w$ had
+indices $a<b$, the coefficient of $z^{r+b-a}$ would be
+$c_b(w)\overline{c_a(w)}\ne0$. Thus exactly one coefficient has
+modulus one and the others vanish. Orthogonality of the $q$th roots gives
+\[
+ q\,p_j(A)=q\sum_t|v_{jt}|^2
+ =\sum_{w^q=1}|c_j(w)|^2
+ =\#\{w:w^q=1,\ c_j(w)\ne0\}.
+\]
+
+Conversely, given the indicated masses $p_j$, assign each root $w$
+an index $j(w)$ so that $qp_j$ roots receive $j$. Put
+\[
+ P_w=\frac1q\sum_{t=0}^{q-1}w^{-t}S^{tm},
+ \qquad V=\sum_{w^q=1}S^{j(w)}P_w .
+\]
+On an eigenvector of $S$ with eigenvalue $z$, $P_w$ acts by
+$1$ if $z^m=w$ and by $0$ otherwise, by the geometric sum.
+Thus $V$ is unitary on the Fourier basis. Its coefficients satisfy
+$c_j(w)=\mathbf{1}_{\{j(w)=j\}}$ by the same sum, giving the required masses.
+\end{proof}
+
+The lemma prescribes totals, leaving the distribution within each class
+unspecified. Multiplying both a matrix and its lift by $S$ shifts the rows,
+so the criterion holds on any translate of $\{0,\ldots,r\}$.
+
+\paragraph{The order-$2m$ example.}
+For $q=2$ the matrix $2U$ of Theorem~\ref{main} is a circulant weighing
+matrix of weight four. It is the case of divisor one in the construction
+of Eades and Hain \cite{eh} given in \cite[Chapter III, Theorem 8, p.~27]{hain}. Multiplying their polynomial
+$-1+x+x^m+x^{m+1}$ by $x^m$ modulo $x^{2m}-1$ gives the polynomial
+of $2U$. Squaring the entries of $U$ yields $B=(I+S)(I+S^m)/4$.
+
+\newpage
+\section{Powers and products}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+The matrix $P=P_1$ in the proof of Lemma~\ref{masses} is the orthogonal
+projection onto the fixed space of $S^m$. The real circulant $U$ acts by
+$S$ on that space and by the identity on its orthogonal complement.
+Both spaces are invariant under $S$, so $U$ is orthogonal.
+
+The coefficients of $U$ at offsets $tm$ are
+$1-1/q$ for $t=0$ and $-1/q$ for $1\le t<q$. At offsets $1+tm$
+they are all $1/q$. Thus
+\[
+ F_B(x)=\left(1-\frac1q\right)^2+\frac{q-1}{q^2}+\frac{x}{q}
+       =\frac{q-1+x}{q}.
+\]
+For $2\le k<m/2$ there is no reduction modulo $x^m-1$ in
+$F_{B^k}=F_B^k$. The mass at residue $k$ is $q^{-k}$, strictly between
+$0$ and $1/q$. Lemma~\ref{masses} with $r=k$ excludes a lift.
+\end{proof}
+
+The same computation gives a test for products of different matrices.
+
+\begin{corollary}\label{product}
+Let $q,m$ be positive integers and $A,B$ be entrywise squared moduli of
+circulant unitaries of order $qm$. For $X=A,B,AB$ put
+$F_X(x)=\sum_{i=0}^{qm-1}X_{i0}x^{i\bmod m}$, indexing from zero.
+Suppose $\deg F_A+\deg F_B<m/2$. Then these polynomials have rational coefficients
+and their least positive common denominators $D(F_X)$ satisfy
+\[
+ D(F_{AB})=D(F_A)D(F_B).
+\]
+A circulant unitary lift of $AB$ requires this product to divide $q$.
+In particular, if $q$ is prime and both $F_A$ and $F_B$ have at least
+two nonzero coefficients, then $AB$ has no such lift.
+\end{corollary}
+
+\begin{proof}
+Lemma~\ref{masses} gives $D(F_A),D(F_B)\mid q$. Each cleared polynomial
+is primitive, since its coefficients sum to its denominator and a common
+prime factor would contradict minimality. Their product stays nonzero
+modulo every prime because polynomials over a field form an integral domain.
+It is therefore primitive. Since $F_{AB}=F_AF_B$, no factor of the product
+of the denominators cancels. Apply the lemma again to any lift of $AB$.
+For prime $q$, a probability vector with at least two positive entries
+cannot have denominator one, so the product is $q^2$.
+\end{proof}
+
+\paragraph{Formal scope.}
+In
+\href{https://github.com/the-omega-institute/trureturing/blob/28fd243b549659523e5969037c3b277d64b5cdde/D5/S3/Quantum/Matrix/Unistochastic/DoublyCirculantMonoid.lean}{\texttt{DoublyCirculantMonoid.lean}}
+the lemma \texttt{square\_counterexample}
+gives, for each integer $n\ge0$, a matrix $B$ of order $2(n+5)$
+such that $B$ has a circulant unitary lift and $B^2$ has none. The Lean theorem \texttt{result} takes $n=0$ to refute universal
+closure. The predicate
+\href{https://github.com/the-omega-institute/trureturing/blob/28fd243b549659523e5969037c3b277d64b5cdde/D5/S3/Quantum/Matrix/CirculantUnitaryLiftRefutation.lean}{\texttt{HasCirculantLift}}
+requires equality to the entrywise squared modulus of a circulant unitary.
+The mass criterion, the extension to $q>2$ and higher powers, and the
+product test have written proofs above.
+
+\begin{thebibliography}{9}
+\small
+\setlength{\itemsep}{2pt}
+\bibitem{source} G. Rajchel-Mieldzio\'c, K. Korzekwa, Z. Pucha\l{}a and K. \.Zyczkowski,
+\emph{Algebraic and geometric structures inside the Birkhoff polytope},
+\href{https://arxiv.org/pdf/2101.11288v1}{arXiv:2101.11288v1} (2021).
+\href{https://doi.org/10.1063/5.0046581}{\emph{J. Math. Phys.} \textbf{63}, 012202 (2022)}.
+\bibitem{meyer} D. A. Meyer,
+\emph{From quantum cellular automata to quantum lattice gases},
+\href{https://arxiv.org/pdf/quant-ph/9604003v2}{arXiv:quant-ph/9604003v2}.
+\emph{J. Stat. Phys.} \textbf{85} (1996), 551--574,
+\href{https://doi.org/10.1007/BF02199356}{doi:10.1007/BF02199356}.
+\bibitem{eh} P. Eades and R. M. Hain,
+\emph{On circulant weighing matrices},
+\href{https://combinatorialpress.com/ars/vol2/}{Ars Combinatoria \textbf{2} (1976), 265--284}.
+\bibitem{hain} R. M. Hain, \emph{Circulant Weighing Matrices},
+M.Sc. thesis, Australian National University (1977),
+\href{https://doi.org/10.25911/5d723c1525de9}{doi:10.25911/5d723c1525de9}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

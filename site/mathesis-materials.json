@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25561589-counterexamples-to-the-doubly-circulant-unistochastic-monoid-conjecture-of/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25561589-counterexamples-to-the-doubly-circulant-unistochastic-monoid-conjecture-of/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25561589-counterexamples-to-the-doubly-circulant-unistochastic-monoid-conjecture-of",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25561589-counterexamples-to-the-doubly-circulant-unistochastic-monoid-conjecture-of/",
+  "slides": [],
+  "version": 1,
+  "visualizations": [],
+  "work": "rajchel-korzekwa-puchala-zyczkowski-2021-doubly-circulant-monoid"
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Counterexamples to the doubly circulant unistochastic monoid conjecture of Rajchel-Mieldzioć, Korzekwa, Puchała and Życzkowski"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-23"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/rajchel-korzekwa-puchala-zyczkowski-2021-doubly-circulant-monoid?version=1"
+license: "CC-BY-4.0"

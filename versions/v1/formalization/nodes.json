@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:rajchel-korzekwa-puchala-zyczkowski-2021-doubly-circulant-monoid:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "28fd243b549659523e5969037c3b277d64b5cdde",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/28fd243b549659523e5969037c3b277d64b5cdde/D5/S3/Quantum/Matrix/Unistochastic/DoublyCirculantMonoid.lean"
+      },
+      "lineage": "collected:rajchel-korzekwa-puchala-zyczkowski-2021-doubly-circulant-monoid:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "rajchel-korzekwa-puchala-zyczkowski-2021-doubly-circulant-monoid",
+      "scope": "in_scope",
+      "statement": "Let $q\\ge2$ and $m\\ge5$ be integers. For the cyclic shift $S$ of\norder $qm$ and identity $I$ of that order, set\n\\[\n P=\\frac1q\\sum_{t=0}^{q-1}S^{tm},\\qquad\n U=I-P+SP,\\qquad B=|U|^{\\circ 2}.\n\\]\nThen $U$ is circulant and orthogonal. For every integer $2\\le k<m/2$,\n$B^k$ has no circulant unitary lift.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples to the doubly circulant unistochastic monoid conjecture of Rajchel-Mieldzioć, Korzekwa, Puchała and Życzkowski",
+      "toolchain": null,
+      "version": 1,
+      "work": "rajchel-korzekwa-puchala-zyczkowski-2021-doubly-circulant-monoid"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:rajchel-korzekwa-puchala-zyczkowski-2021-doubly-circulant-monoid:1:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "28fd243b549659523e5969037c3b277d64b5cdde",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/28fd243b549659523e5969037c3b277d64b5cdde/D5/S3/Quantum/Matrix/Unistochastic/DoublyCirculantMonoid.lean"
+      },
+      "lineage": "collected:rajchel-korzekwa-puchala-zyczkowski-2021-doubly-circulant-monoid:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "rajchel-korzekwa-puchala-zyczkowski-2021-doubly-circulant-monoid",
+      "scope": "in_scope",
+      "statement": "Let $q,m,r$ be integers with $q,m\\ge1$ and $0\\le r<m/2$.\nAmong entrywise squared moduli of circulant unitaries of order $qm$,\nthe possible first-column masses grouped by row index modulo $m$ and supported on\n$\\{0,\\ldots,r\\}$ are exactly the probability vectors supported there\nwhose entries belong to $\\frac1q\\mathbb Z$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples to the doubly circulant unistochastic monoid conjecture of Rajchel-Mieldzioć, Korzekwa, Puchała and Życzkowski",
+      "toolchain": null,
+      "version": 1,
+      "work": "rajchel-korzekwa-puchala-zyczkowski-2021-doubly-circulant-monoid"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:rajchel-korzekwa-puchala-zyczkowski-2021-doubly-circulant-monoid:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "28fd243b549659523e5969037c3b277d64b5cdde",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/28fd243b549659523e5969037c3b277d64b5cdde/D5/S3/Quantum/Matrix/Unistochastic/DoublyCirculantMonoid.lean"
+      },
+      "lineage": "collected:rajchel-korzekwa-puchala-zyczkowski-2021-doubly-circulant-monoid:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "rajchel-korzekwa-puchala-zyczkowski-2021-doubly-circulant-monoid",
+      "scope": "in_scope",
+      "statement": "Let $q,m$ be positive integers and $A,B$ be entrywise squared moduli of\ncirculant unitaries of order $qm$. For $X=A,B,AB$ put\n$F_X(x)=\\sum_{i=0}^{qm-1}X_{i0}x^{i\\bmod m}$, indexing from zero.\nSuppose $\\deg F_A+\\deg F_B<m/2$. Then these polynomials have rational coefficients\nand their least positive common denominators $D(F_X)$ satisfy\n\\[\n D(F_{AB})=D(F_A)D(F_B).\n\\]\nA circulant unitary lift of $AB$ requires this product to divide $q$.\nIn particular, if $q$ is prime and both $F_A$ and $F_B$ have at least\ntwo nonzero coefficients, then $AB$ has no such lift.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples to the doubly circulant unistochastic monoid conjecture of Rajchel-Mieldzioć, Korzekwa, Puchała and Życzkowski",
+      "toolchain": null,
+      "version": 1,
+      "work": "rajchel-korzekwa-puchala-zyczkowski-2021-doubly-circulant-monoid"
+    }
+  ]
+}
